@@ -49,6 +49,7 @@
             this.btnCheck.Size = new System.Drawing.Size(800, 40);
             this.btnCheck.TabIndex = 3;
             this.btnCheck.Text = "Kiểm tra cập nhật";
+            this.btnCheck.Click += new System.EventHandler(this.btnCheck_Click);
             // 
             // label1
             // 
