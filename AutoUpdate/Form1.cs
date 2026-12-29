@@ -18,7 +18,7 @@ namespace AutoUpdate
 
             var version = Assembly.GetExecutingAssembly().GetName().Version.ToString(3);
             Text = "AutoUpdateSample v" + version;
-            //Shown += async (s, e) => await CheckUpdateAsync();
+            Shown += async (s, e) => await CheckUpdateAsync();
         }
 
         private async void btnCheck_Click(object sender, EventArgs e)
@@ -31,7 +31,7 @@ namespace AutoUpdate
             btnCheck.Enabled = false;
             try
             {
-                lblStatus.Text = "Đang kiểm tra...";
+                lblStatus.Text = "Đang kiểm tra....";
                 await Task.Delay(1000); // Giả lập chờ 1 giây để thấy status
                 var mgr = new UpdateManager(new GithubSource(RepoUrl, null, false));
                 if (!mgr.IsInstalled)
