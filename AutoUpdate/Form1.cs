@@ -10,7 +10,7 @@ namespace AutoUpdate
     public partial class MainForm : Form
     {
         // ĐỔI thành repo của bạn
-        private const string RepoUrl = "https://github.com/USER/REPO";
+        private const string RepoUrl = "https://github.com/TeikTruong/AutoUpdate";
 
         public MainForm()
         {
