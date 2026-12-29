@@ -54,11 +54,11 @@
             // label1
             // 
             this.label1.AutoSize = true;
-            this.label1.Location = new System.Drawing.Point(141, 87);
+            this.label1.Location = new System.Drawing.Point(351, 100);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(38, 13);
+            this.label1.Size = new System.Drawing.Size(44, 13);
             this.label1.TabIndex = 4;
-            this.label1.Text = "Monify";
+            this.label1.Text = "bản mới";
             this.label1.Click += new System.EventHandler(this.label1_Click);
             // 
             // MainForm
