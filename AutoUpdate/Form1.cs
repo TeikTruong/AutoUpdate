@@ -18,7 +18,7 @@ namespace AutoUpdate
 
             var version = Assembly.GetExecutingAssembly().GetName().Version.ToString(3);
             Text = "AutoUpdateSample v" + version;
-            Shown += async (s, e) => await CheckUpdateAsync();
+            //Shown += async (s, e) => await CheckUpdateAsync();
         }
 
         private async void btnCheck_Click(object sender, EventArgs e)
