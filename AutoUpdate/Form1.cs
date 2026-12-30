@@ -16,7 +16,7 @@ namespace AutoUpdate
         {
             InitializeComponent();
 
-            var version = Assembly.GetExecutingAssembly().GetName().Version.ToString(3);
+            var version = Assembly.GetExecutingAssembly().GetName().Version.ToString(4);
             Text = "AutoUpdateSample v" + version;
             //Shown += async (s, e) => await CheckUpdateAsync();
         }
